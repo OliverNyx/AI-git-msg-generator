@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/can1357/llm-git/main/assets/banner.png" alt="lgit">
+  <img src="https://raw.githubusercontent.com/OliverNyx/AI-git-msg-generator/main/assets/banner.png" alt="lgit">
 </p>
 
 <p align="center">
@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/can1357/llm-git/actions"><img src="https://img.shields.io/github/actions/workflow/status/can1357/llm-git/ci.yml?style=flat&colorA=222222&colorB=3FB950" alt="CI"></a>
+  <a href="https://github.com/OliverNyx/AI-git-msg-generator/actions"><img src="https://img.shields.io/github/actions/workflow/status/can1357/llm-git/ci.yml?style=flat&colorA=222222&colorB=3FB950" alt="CI"></a>
   <a href="https://crates.io/crates/llm-git"><img src="https://img.shields.io/crates/v/llm-git?style=flat&colorA=222222&colorB=dea584" alt="Crates.io"></a>
-  <a href="https://github.com/can1357/llm-git/blob/main/LICENSE"><img src="https://img.shields.io/github/license/can1357/llm-git?style=flat&colorA=222222&colorB=58A6FF" alt="License"></a>
+  <a href="https://github.com/OliverNyx/AI-git-msg-generator/blob/main/LICENSE"><img src="https://img.shields.io/github/license/OliverNyx/AI-git-msg-generator?style=flat&colorA=222222&colorB=58A6FF" alt="License"></a>
   <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-nightly-dea584?style=flat&colorA=222222&logo=rust&logoColor=white" alt="Rust"></a>
 </p>
 
@@ -122,7 +122,7 @@ Disable with `--no-changelog` or `changelog_enabled = false` in config.
 
 ## Configuration
 
-Create `~/.config/llm-git/config.toml`:
+Create `~/.config/OliverNyx/config.toml`:
 
 ```toml
 # API
@@ -214,7 +214,7 @@ default = true
 |----------|-------------|---------|
 | `LLM_GIT_API_URL` | API endpoint | `http://localhost:4000` |
 | `LLM_GIT_API_KEY` | API key | none |
-| `LLM_GIT_CONFIG` | Config file path | `~/.config/llm-git/config.toml` |
+| `LLM_GIT_CONFIG` | Config file path | `~/.config/AI-git-msg-generator/config.toml` |
 | `LLM_GIT_VERBOSE` | Debug output | `false` |
 
 ## Installation
@@ -228,7 +228,7 @@ cargo install llm-git
 ### From source
 
 ```bash
-git clone https://github.com/can1357/llm-git.git
+git clone https://github.com/OliverNyx/AI-git-msg-generator.git
 cd llm-git
 cargo install --path .
 ```
